@@ -1,0 +1,10 @@
+$ python3 check_3973.py
+Hermite orthogonality, generator and three dissipation levels verified through n=14
+Mixed curvature flux and exact signed jump cancellation verified for 12 metrics
+Flat Fourier mode a=0.00390625, max first variation error=0.571974
+Flat Fourier mode a=0.00024414062, max first variation error=0.0367136
+Flat Fourier mode a=1.5258789e-05, max first variation error=0.00229846
+Circle a/R=0.1, normalized deficit=0.282808133, limit=0.282094792
+Circle a/R=0.05, normalized deficit=0.282271599, limit=0.282094792
+Circle a/R=0.025, normalized deficit=0.2821389, limit=0.282094792
+Circle a/R=0.0125, normalized deficit=0.282105813, limit=0.282094792

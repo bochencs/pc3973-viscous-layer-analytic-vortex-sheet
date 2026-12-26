@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification code, please cite it as below."
+title: "Formation of a Viscous Layer from an Analytic Vortex Sheet (PC-3973)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+repository-code: "https://github.com/bochencs/pc3973-viscous-layer-analytic-vortex-sheet"
+license: CC-BY-4.0
